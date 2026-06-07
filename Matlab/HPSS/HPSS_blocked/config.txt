@@ -1,0 +1,34 @@
+% Configuration Data for HPSS Algorithm
+% (lines with "%" in front will be ignored, as will be empty ones)
+
+% Decision threshold, what is assigned to transient and what to harmonic
+Contribution_threshold = 0.5
+
+% Length of median-filter in Hz
+frequencyFilterLength = 400
+
+% Write a .wav file from the calculated signal
+Create_wav = 0
+
+% Play sound of the masks 
+% no playback: 0; harmonic = 1; transient = 2; through = 3
+playback = 0
+
+% Window length for short term fourier transform; Overlap [0...1]
+window_length = 512
+window_type =  hann
+
+% overlap different to 0.5 needs adaptation in hpss blocked (blocksizes)
+overlap = 0.5
+fft_length = 1024
+
+% Number of Blocks for real time calculation (Fs*time/windowlegth)
+NBlocks = 35
+
+%psycho length in ms
+ps_length = 50
+time_ratio = 0.3
+frequ_ratio = 0.85
+
+
+odf = 1
