@@ -1,0 +1,25 @@
+# Build outputs
+build/
+out/
+
+# Generated JUCE artifacts
+JuceLibraryCode/
+Builds/
+
+# IDE caches
+.vs/
+.vscode/.cmake/
+
+# MSVC cache/user files
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.ipch
+
+# Plugin binaries generated during local testing
+*.vst3
+*.component
+*.exe
+*.ilk
+*.pdb
